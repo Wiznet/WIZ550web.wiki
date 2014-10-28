@@ -1,5 +1,5 @@
 # github를 통한 개발 참여
-XE 오픈소스 프로젝트에 코드를 기여하기 위한 방법과 몇가지 규칙을 안내합니다.
+오픈소스 프로젝트에 코드를 기여하기 위한 방법과 몇가지 규칙을 안내합니다.
 
 ## 저장소 fork
 - 저장소 오른쪽 상단의 [fork]를 눌러 자신의 저장소에 복제할 수 있습니다.
@@ -24,3 +24,5 @@ git branch NEW-FEATURE upstream/develop
 - merge commit이 포함되지 않도록 rebase를 이용 `git rebase upstream/develop`
 - 새로운 브랜치로 기존 커밋을 골라 가져올 수 있습니다. `git cherry-pick COMMIT-HASH`
 - 절대 수정이 필요한 부분 외 coding convention을 변경하지 말아주세요.
+
+이 자료는 [xpressengine](https://github.com/xpressengine/xe-core/wiki/How-to-contribute) 를 참고하여 변경한 것입니다.
