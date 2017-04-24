@@ -1,1 +1,1 @@
-#### [[H/W revision]]
+[[H/W revision]]
