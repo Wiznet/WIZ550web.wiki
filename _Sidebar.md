@@ -1,3 +1,3 @@
- - [[H/W revision]]
- - [[S/W revision]]
+ - [[HW revision]]
+ - [[SW revision]]
  - [[Develop Env.]]
