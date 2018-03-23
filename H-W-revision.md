@@ -1,3 +1,11 @@
+##  H/W Revision 1.2 #
+ - Modified silk of switch operation information
+        - SW3(boot)
+        - SW4(app_boot)
+ - Modified PCB inner layer
+        - VCC and GND of the inner layer were connected to CHGND.
+        - It separate to CHGND
+
 ##  H/W Revision 1.1 #
 
  - Add Resistor 33R Damping for EMI issue
